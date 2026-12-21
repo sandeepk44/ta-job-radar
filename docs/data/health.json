@@ -1,96 +1,94 @@
 {
-  "run_at": "2026-12-20T05:32:45+00:00",
+  "run_at": "2026-12-21T06:08:35+00:00",
   "sources": {
     "web_search": {
       "ok": true,
-      "fetched": 15,
-      "seconds": 79.8
+      "fetched": 26,
+      "seconds": 86.9
     },
     "adzuna": {
       "ok": true,
-      "fetched": 4033,
-      "seconds": 110.2,
-      "kept": 475
+      "fetched": 3871,
+      "seconds": 104.0,
+      "kept": 382
     },
     "jooble": {
       "ok": true,
       "fetched": 240,
-      "seconds": 10.4,
-      "kept": 203
+      "seconds": 9.8,
+      "kept": 187
     },
     "reed": {
       "ok": true,
       "fetched": 1600,
-      "seconds": 13.5,
-      "kept": 529
+      "seconds": 12.1,
+      "kept": 530
     },
     "himalayas": {
       "ok": true,
       "fetched": 244,
-      "seconds": 17.3,
+      "seconds": 16.1,
       "kept": 8
     },
     "remotive": {
       "ok": true,
-      "fetched": 13,
-      "seconds": 0.1
+      "fetched": 14,
+      "seconds": 0.0
     },
     "jobicy": {
       "ok": true,
-      "fetched": 40,
-      "seconds": 0.3
+      "fetched": 41,
+      "seconds": 0.2
     },
     "remoteok": {
       "ok": true,
       "fetched": 2,
-      "seconds": 0.5,
-      "kept": 1
+      "seconds": 0.4
     },
     "arbeitnow": {
       "ok": true,
-      "fetched": 138,
-      "seconds": 29.9,
+      "fetched": 137,
+      "seconds": 16.7,
       "kept": 70
     },
     "discovery": {
       "ok": true,
       "fetched": 0,
-      "seconds": 538.1
+      "seconds": 490.3
     },
     "greenhouse": {
       "ok": true,
-      "fetched": 1547,
-      "seconds": 256.1,
-      "kept": 871
+      "fetched": 1593,
+      "seconds": 284.5,
+      "kept": 892
     },
     "lever": {
       "ok": true,
-      "fetched": 225,
-      "seconds": 52.5,
-      "kept": 51
+      "fetched": 211,
+      "seconds": 80.5,
+      "kept": 50
     },
     "ashby": {
       "ok": true,
-      "fetched": 311,
-      "seconds": 103.5,
-      "kept": 213
+      "fetched": 308,
+      "seconds": 105.9,
+      "kept": 211
     },
     "smartrecruiters": {
       "ok": true,
-      "fetched": 443,
-      "seconds": 237.5,
-      "kept": 219
+      "fetched": 463,
+      "seconds": 343.2,
+      "kept": 229
     },
     "workable": {
       "ok": true,
-      "fetched": 105,
-      "seconds": 262.2,
-      "kept": 3
+      "fetched": 0,
+      "seconds": 1122.3
     },
     "recruitee": {
       "ok": true,
-      "fetched": 22,
-      "seconds": 40.5,
+      "fetched": 23,
+      "seconds": 41.5,
       "kept": 10
     },
     "personio": {
@@ -101,29 +99,29 @@
     "workday": {
       "ok": true,
       "fetched": 3,
-      "seconds": 35.4,
+      "seconds": 5.4,
       "kept": 3
     },
     "breezy": {
       "ok": true,
       "fetched": 6,
-      "seconds": 8.3,
+      "seconds": 8.6,
       "kept": 2
     },
     "oracle": {
       "ok": true,
-      "fetched": 129,
-      "seconds": 90.9,
-      "kept": 89
+      "fetched": 127,
+      "seconds": 97.3,
+      "kept": 88
     },
     "web": {
-      "kept": 14
+      "kept": 24
     }
   },
   "boards": {
     "greenhouse:stripe": {
       "ok": true,
-      "hr_jobs": 26
+      "hr_jobs": 24
     },
     "greenhouse:airbnb": {
       "ok": true,
@@ -411,7 +409,7 @@
     },
     "greenhouse:andurilindustries": {
       "ok": true,
-      "hr_jobs": 136
+      "hr_jobs": 135
     },
     "greenhouse:flexport": {
       "ok": true,
@@ -511,7 +509,7 @@
     },
     "greenhouse:vast": {
       "ok": true,
-      "hr_jobs": 14
+      "hr_jobs": 15
     },
     "greenhouse:canonical_managed_posts": {
       "ok": true,
@@ -715,7 +713,7 @@
     },
     "greenhouse:bybit": {
       "ok": true,
-      "hr_jobs": 3
+      "hr_jobs": 4
     },
     "greenhouse:flowtraders": {
       "ok": true,
@@ -1011,7 +1009,7 @@
     },
     "greenhouse:orioninnovation": {
       "ok": true,
-      "hr_jobs": 4
+      "hr_jobs": 3
     },
     "greenhouse:later": {
       "ok": true,
@@ -1037,13 +1035,69 @@
       "ok": true,
       "hr_jobs": 0
     },
+    "greenhouse:canonical": {
+      "ok": true,
+      "hr_jobs": 17
+    },
+    "greenhouse:solera": {
+      "ok": true,
+      "hr_jobs": 0
+    },
+    "greenhouse:precisionaq": {
+      "ok": true,
+      "hr_jobs": 2
+    },
+    "greenhouse:westernunion": {
+      "ok": true,
+      "hr_jobs": 1
+    },
+    "greenhouse:adaptivebiotechnologies": {
+      "ok": true,
+      "hr_jobs": 1
+    },
+    "greenhouse:knowbe4": {
+      "ok": true,
+      "hr_jobs": 6
+    },
+    "greenhouse:fleishmanhillard": {
+      "ok": true,
+      "hr_jobs": 0
+    },
+    "greenhouse:iris": {
+      "ok": true,
+      "hr_jobs": 0
+    },
+    "greenhouse:alveole": {
+      "ok": true,
+      "hr_jobs": 0
+    },
+    "greenhouse:deliveroo": {
+      "ok": true,
+      "hr_jobs": 6
+    },
+    "greenhouse:butternutbox": {
+      "ok": true,
+      "hr_jobs": 2
+    },
+    "greenhouse:charles": {
+      "ok": true,
+      "hr_jobs": 0
+    },
+    "greenhouse:adyen": {
+      "ok": true,
+      "hr_jobs": 8
+    },
+    "greenhouse:rubrik": {
+      "ok": true,
+      "hr_jobs": 5
+    },
     "lever:cred": {
       "ok": true,
       "hr_jobs": 0
     },
     "lever:meesho": {
       "ok": true,
-      "hr_jobs": 7
+      "hr_jobs": 6
     },
     "lever:zeta": {
       "ok": true,
@@ -1087,7 +1141,7 @@
     },
     "lever:jobgether": {
       "ok": true,
-      "hr_jobs": 164
+      "hr_jobs": 151
     },
     "lever:jobvite": {
       "ok": true,
@@ -1184,6 +1238,10 @@
     "lever:moonpig": {
       "ok": true,
       "hr_jobs": 2
+    },
+    "lever:contentsquare": {
+      "ok": true,
+      "hr_jobs": 0
     },
     "ashby:openai": {
       "ok": true,
@@ -1295,7 +1353,7 @@
     },
     "ashby:clera": {
       "ok": true,
-      "hr_jobs": 9
+      "hr_jobs": 8
     },
     "ashby:stratos": {
       "ok": true,
@@ -1419,7 +1477,7 @@
     },
     "ashby:true-talent-solutions-partners": {
       "ok": true,
-      "hr_jobs": 4
+      "hr_jobs": 3
     },
     "ashby:atomic": {
       "ok": true,
@@ -1575,7 +1633,15 @@
     },
     "ashby:legora": {
       "ok": true,
-      "hr_jobs": 31
+      "hr_jobs": 30
+    },
+    "ashby:loveholidays": {
+      "ok": true,
+      "hr_jobs": 0
+    },
+    "ashby:epassi": {
+      "ok": true,
+      "hr_jobs": 0
     },
     "smartrecruiters:Visa": {
       "ok": true,
@@ -1583,7 +1649,7 @@
     },
     "smartrecruiters:BoschGroup": {
       "ok": true,
-      "hr_jobs": 28
+      "hr_jobs": 27
     },
     "smartrecruiters:ServiceNow": {
       "ok": true,
@@ -1603,7 +1669,7 @@
     },
     "smartrecruiters:DeliveryHero": {
       "ok": true,
-      "hr_jobs": 37
+      "hr_jobs": 38
     },
     "smartrecruiters:Talabat": {
       "ok": true,
@@ -1731,7 +1797,7 @@
     },
     "smartrecruiters:deliveryhero": {
       "ok": true,
-      "hr_jobs": 37
+      "hr_jobs": 38
     },
     "smartrecruiters:genesis": {
       "ok": true,
@@ -1865,6 +1931,22 @@
       "ok": true,
       "hr_jobs": 2
     },
+    "smartrecruiters:bigcommerce": {
+      "ok": true,
+      "hr_jobs": 0
+    },
+    "smartrecruiters:rewardgateway": {
+      "ok": true,
+      "hr_jobs": 0
+    },
+    "smartrecruiters:ncc": {
+      "ok": true,
+      "hr_jobs": 1
+    },
+    "smartrecruiters:securitas": {
+      "ok": true,
+      "hr_jobs": 18
+    },
     "workable:tiger-analytics": {
       "ok": false,
       "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/tiger-analytics?details=true (Caused by Respons"
@@ -1922,268 +2004,292 @@
       "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/brunel?details=true (Caused by ResponseError('t"
     },
     "workable:mra": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/mra?details=true (Caused by ResponseError('too "
     },
     "workable:adaptavist": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/adaptavist?details=true (Caused by ResponseErro"
     },
     "workable:michaelpage": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/michaelpage?details=true (Caused by ResponseErr"
     },
     "workable:talent": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/talent?details=true (Caused by ResponseError('t"
     },
     "workable:pavago": {
-      "ok": true,
-      "hr_jobs": 102
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/pavago?details=true (Caused by ResponseError('t"
     },
     "workable:algoleap": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/algoleap?details=true (Caused by ResponseError("
     },
     "workable:teamup": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/teamup?details=true (Caused by ResponseError('t"
     },
     "workable:hibob": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/hibob?details=true (Caused by ResponseError('to"
     },
     "workable:matcha": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/matcha?details=true (Caused by ResponseError('t"
     },
     "workable:kotak-mahindra-bank": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/kotak-mahindra-bank?details=true (Caused by Res"
     },
     "workable:infoblox": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/infoblox?details=true (Caused by ResponseError("
     },
     "workable:centific": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/centific?details=true (Caused by ResponseError("
     },
     "workable:eightfold": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/eightfold?details=true (Caused by ResponseError"
     },
     "workable:boundless": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/boundless?details=true (Caused by ResponseError"
     },
     "workable:taskus": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/taskus?details=true (Caused by ResponseError('t"
     },
     "workable:career": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/career?details=true (Caused by ResponseError('t"
     },
     "workable:maersk": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/maersk?details=true (Caused by ResponseError('t"
     },
     "workable:valeo": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/valeo?details=true (Caused by ResponseError('to"
     },
     "workable:natwest": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/natwest?details=true (Caused by ResponseError('"
     },
     "workable:chubb": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/chubb?details=true (Caused by ResponseError('to"
     },
     "workable:procore-technologies": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/procore-technologies?details=true (Caused by Re"
     },
     "workable:secsinthecity": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/secsinthecity?details=true (Caused by ResponseE"
     },
     "workable:alliance-personnel": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/alliance-personnel?details=true (Caused by Resp"
     },
     "workable:ps-recruits": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/ps-recruits?details=true (Caused by ResponseErr"
     },
     "workable:careerjet": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/careerjet?details=true (Caused by ResponseError"
     },
     "workable:jobbatical": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/jobbatical?details=true (Caused by ResponseErro"
     },
     "workable:avnet": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/avnet?details=true (Caused by ResponseError('to"
     },
     "workable:bristlecone": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/bristlecone?details=true (Caused by ResponseErr"
     },
     "workable:ryan": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/ryan?details=true (Caused by ResponseError('too"
     },
     "workable:parexel": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/parexel?details=true (Caused by ResponseError('"
     },
     "workable:bakertilly": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/bakertilly?details=true (Caused by ResponseErro"
     },
     "workable:cushman-and-wakefield": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/cushman-and-wakefield?details=true (Caused by R"
     },
     "workable:humanforce": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/humanforce?details=true (Caused by ResponseErro"
     },
     "workable:dover": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/dover?details=true (Caused by ResponseError('to"
     },
     "workable:mindlance": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/mindlance?details=true (Caused by ResponseError"
     },
     "workable:cielotalent": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/cielotalent?details=true (Caused by ResponseErr"
     },
     "workable:police": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/police?details=true (Caused by ResponseError('t"
     },
     "workable:interaction": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/interaction?details=true (Caused by ResponseErr"
     },
     "workable:omnia": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/omnia?details=true (Caused by ResponseError('to"
     },
     "workable:pasha-financial": {
-      "ok": true,
-      "hr_jobs": 3
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/pasha-financial?details=true (Caused by Respons"
     },
     "workable:gulfcareergroup": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/gulfcareergroup?details=true (Caused by Respons"
     },
     "workable:quick": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/quick?details=true (Caused by ResponseError('to"
     },
     "workable:gcore": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/gcore?details=true (Caused by ResponseError('to"
     },
     "workable:veolia": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/veolia?details=true (Caused by ResponseError('t"
     },
     "workable:lokal": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/lokal?details=true (Caused by ResponseError('to"
     },
     "workable:ibis": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/ibis?details=true (Caused by ResponseError('too"
     },
     "workable:sutherland": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/sutherland?details=true (Caused by ResponseErro"
     },
     "workable:sofitel": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/sofitel?details=true (Caused by ResponseError('"
     },
     "workable:novotel": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/novotel?details=true (Caused by ResponseError('"
     },
     "workable:indegene": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/indegene?details=true (Caused by ResponseError("
     },
     "workable:square": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/square?details=true (Caused by ResponseError('t"
     },
     "workable:sphere": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/sphere?details=true (Caused by ResponseError('t"
     },
     "workable:connect": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/connect?details=true (Caused by ResponseError('"
     },
     "workable:amplifon": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/amplifon?details=true (Caused by ResponseError("
     },
     "workable:scania": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/scania?details=true (Caused by ResponseError('t"
     },
     "workable:dis": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/dis?details=true (Caused by ResponseError('too "
     },
     "workable:metaintro": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/metaintro?details=true (Caused by ResponseError"
     },
     "workable:celebal-technologies": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/celebal-technologies?details=true (Caused by Re"
     },
     "workable:eversana": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/eversana?details=true (Caused by ResponseError("
     },
     "workable:syngenta": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/syngenta?details=true (Caused by ResponseError("
     },
     "workable:boeing": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/boeing?details=true (Caused by ResponseError('t"
     },
     "workable:lvmh": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/lvmh?details=true (Caused by ResponseError('too"
     },
     "workable:regal": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/regal?details=true (Caused by ResponseError('to"
     },
     "workable:personnel": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/personnel?details=true (Caused by ResponseError"
     },
     "workable:kbr": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/kbr?details=true (Caused by ResponseError('too "
     },
     "workable:firework": {
-      "ok": true,
-      "hr_jobs": 0
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/firework?details=true (Caused by ResponseError("
+    },
+    "workable:jbpco": {
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/jbpco?details=true (Caused by ResponseError('to"
+    },
+    "workable:strada": {
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/strada?details=true (Caused by ResponseError('t"
+    },
+    "workable:navan": {
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/navan?details=true (Caused by ResponseError('to"
+    },
+    "workable:essar": {
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/essar?details=true (Caused by ResponseError('to"
+    },
+    "workable:netsmart-technologies": {
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/netsmart-technologies?details=true (Caused by R"
+    },
+    "workable:interviewkickstart": {
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='apply.workable.com', port=443): Max retries exceeded with url: /api/v1/widget/accounts/interviewkickstart?details=true (Caused by Resp"
     },
     "recruitee:axi": {
       "ok": true,
@@ -2297,9 +2403,13 @@
       "ok": true,
       "hr_jobs": 2
     },
-    "workday:https://workiva.wd503.myworkdayjobs.com/careers": {
-      "ok": false,
-      "error": "HTTPSConnectionPool(host='workiva.wd503.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/workiva/careers/jobs (Caused by ResponseError('t"
+    "recruitee:traceair": {
+      "ok": true,
+      "hr_jobs": 0
+    },
+    "recruitee:metwabeveiliging": {
+      "ok": true,
+      "hr_jobs": 1
     },
     "workday:https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers": {
       "ok": true,
@@ -2308,10 +2418,6 @@
     "workday:https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes": {
       "ok": true,
       "hr_jobs": 0
-    },
-    "workday:https://erm.wd3.myworkdayjobs.com/ERM_Careers": {
-      "ok": false,
-      "error": "HTTPSConnectionPool(host='erm.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/erm/ERM_Careers/jobs (Caused by ResponseError('too man"
     },
     "breezy:tsunami-tsolutions": {
       "ok": true,
@@ -2347,7 +2453,7 @@
     },
     "oracle:https://egug.fa.us2.oraclecloud.com/CX_1": {
       "ok": true,
-      "hr_jobs": 3
+      "hr_jobs": 2
     },
     "oracle:https://eeho.fa.us2.oraclecloud.com/CX_1": {
       "ok": true,
@@ -2379,7 +2485,7 @@
     },
     "oracle:https://ibpcjb.fa.ocs.oraclecloud.com/CX_1": {
       "ok": true,
-      "hr_jobs": 11
+      "hr_jobs": 10
     },
     "oracle:https://ibtcjb.fa.ocs.oraclecloud.com/cx_2": {
       "ok": true,
@@ -2423,25 +2529,25 @@
       "host": "jooble.org",
       "calls": 2,
       "jobs": 40,
-      "key_used_total": 43
+      "key_used_total": 45
     },
     "in": {
       "host": "in.jooble.org",
       "calls": 2,
       "jobs": 40,
-      "key_used_total": 26
+      "key_used_total": 28
     },
     "ae": {
       "host": "ae.jooble.org",
       "calls": 2,
       "jobs": 40,
-      "key_used_total": 26
+      "key_used_total": 28
     },
     "sa": {
       "host": "sa.jooble.org",
       "calls": 2,
       "jobs": 40,
-      "key_used_total": 26
+      "key_used_total": 28
     },
     "qa": {
       "skipped": "add a key from https://qa.jooble.org/api/about to JOOBLE_KEYS as qa=KEY"
@@ -2459,7 +2565,7 @@
       "host": "sg.jooble.org",
       "calls": 2,
       "jobs": 40,
-      "key_used_total": 26
+      "key_used_total": 28
     },
     "my": {
       "skipped": "add a key from https://my.jooble.org/api/about to JOOBLE_KEYS as my=KEY"
@@ -2489,65 +2595,64 @@
       "host": "ie.jooble.org",
       "calls": 2,
       "jobs": 40,
-      "key_used_total": 26
+      "key_used_total": 28
     }
   },
   "web_search": {
     "providers": {
       "tavily": {
         "queries": 15,
-        "used_this_month": 195,
+        "used_this_month": 210,
         "monthly_cap": 450
       },
       "serper": {
         "queries": 20,
-        "used_this_month": 260,
+        "used_this_month": 280,
         "monthly_cap": 600
       }
     },
     "queries": 35,
-    "results": 284,
-    "new_boards": [
-      "oracle:https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hkbu"
-    ],
-    "web_jobs": 15,
+    "results": 350,
+    "new_boards": [],
+    "web_jobs": 26,
     "query_cycle_length": 834
   },
   "discovery": {
     "companies_checked": 179,
     "boards_found": [
-      "workable:lvmh",
-      "workable:regal",
-      "greenhouse:fourkites",
-      "workable:personnel",
-      "workable:kbr",
-      "workable:firework",
-      "greenhouse:quince",
-      "greenhouse:fictiv",
-      "greenhouse:kaseya",
-      "greenhouse:caladan",
-      "greenhouse:virtu",
-      "smartrecruiters:aurumdatasolutions",
-      "greenhouse:nasdaq",
-      "smartrecruiters:intuitive",
-      "greenhouse:orioninnovation",
-      "greenhouse:later",
-      "greenhouse:hrtechx",
-      "greenhouse:byd",
-      "greenhouse:phmg",
-      "greenhouse:clearviewhealthcarepartners",
-      "greenhouse:reliant",
-      "lever:zeeco",
-      "ashby:legora",
-      "breezy:skycare",
-      "smartrecruiters:thales",
-      "lever:moonpig",
-      "recruitee:eventim",
-      "breezy:inspire"
+      "greenhouse:canonical",
+      "workable:jbpco",
+      "workable:strada",
+      "workable:navan",
+      "workable:essar",
+      "workable:netsmart-technologies",
+      "workable:interviewkickstart",
+      "greenhouse:solera",
+      "greenhouse:precisionaq",
+      "smartrecruiters:bigcommerce",
+      "greenhouse:westernunion",
+      "greenhouse:adaptivebiotechnologies",
+      "greenhouse:knowbe4",
+      "greenhouse:fleishmanhillard",
+      "recruitee:traceair",
+      "greenhouse:iris",
+      "lever:contentsquare",
+      "greenhouse:alveole",
+      "greenhouse:deliveroo",
+      "greenhouse:butternutbox",
+      "ashby:loveholidays",
+      "smartrecruiters:rewardgateway",
+      "recruitee:metwabeveiliging",
+      "ashby:epassi",
+      "greenhouse:charles",
+      "greenhouse:adyen",
+      "smartrecruiters:ncc",
+      "smartrecruiters:securitas",
+      "greenhouse:rubrik"
     ],
-    "cache_size": 2327
+    "cache_size": 2506
   },
-  "discovered_boards": 580,
+  "discovered_boards": 609,
   "sponsor_registers": {
     "uk": {
       "updated": "2026-12-17T18:47:45",
@@ -2557,7 +2662,7 @@
     "us": {
       "ok": false,
       "error": "no DOL LCA file could be read (set repo variable US_H1B_URLS to the xlsx link, or add data/sponsors/manual/us_*.csv)",
-      "last_attempt": "2026-12-20T05:32:45"
+      "last_attempt": "2026-12-21T06:08:35"
     },
     "nl": {
       "updated": "2026-12-17T18:47:47",
@@ -2565,11 +2670,11 @@
       "ok": true
     }
   },
-  "http_calls": 3756,
-  "new_today": 253,
+  "http_calls": 3674,
+  "new_today": 189,
   "counts": {
-    "abroad": 3729,
-    "india": 380,
+    "abroad": 3864,
+    "india": 397,
     "remote_india": 5
   }
 }
