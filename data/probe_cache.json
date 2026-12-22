@@ -10022,5 +10022,721 @@
   "bbrecruiting personalberatung": {
     "checked": "2026-12-21",
     "hit": null
+  },
+  "es": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "nomado24": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "lyra health": {
+    "checked": "2026-12-22",
+    "hit": "lever:lyrahealth"
+  },
+  "change recruitment": {
+    "checked": "2026-12-22",
+    "hit": "recruitee:change"
+  },
+  "tenneco": {
+    "checked": "2026-12-22",
+    "hit": "workable:tenneco"
+  },
+  "mistral": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "hyperbolic": {
+    "checked": "2026-12-22",
+    "hit": "ashby:hyperbolic"
+  },
+  "eastvantage": {
+    "checked": "2026-12-22",
+    "hit": "workable:eastvantage"
+  },
+  "smiths": {
+    "checked": "2026-12-22",
+    "hit": "workable:smiths"
+  },
+  "lokal app": {
+    "checked": "2026-12-22",
+    "hit": "workable:lokal-app"
+  },
+  "vois": {
+    "checked": "2026-12-22",
+    "hit": "workable:vois"
+  },
+  "bayer": {
+    "checked": "2026-12-22",
+    "hit": "workable:bayer"
+  },
+  "healthminds consulting": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "testhiring": {
+    "checked": "2026-12-22",
+    "hit": "workable:testhiring"
+  },
+  "gunnam associates": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "papigen": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "dreamcast": {
+    "checked": "2026-12-22",
+    "hit": "workable:dreamcast"
+  },
+  "fronix services": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "incubxperts technoconsulting": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "loom solar": {
+    "checked": "2026-12-22",
+    "hit": "workable:loom-solar"
+  },
+  "engie": {
+    "checked": "2026-12-22",
+    "hit": "workable:engie"
+  },
+  "pfit global solutions": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "hrc global services": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "tekwissen": {
+    "checked": "2026-12-22",
+    "hit": "workable:tekwissen"
+  },
+  "roblox": {
+    "checked": "2026-12-22",
+    "hit": "greenhouse:roblox"
+  },
+  "bullish": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "blitzenx": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "light and wonder": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "verisk": {
+    "checked": "2026-12-22",
+    "hit": "workable:verisk"
+  },
+  "antal": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "saarthi": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "d e shaw": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "experian": {
+    "checked": "2026-12-22",
+    "hit": "smartrecruiters:experian"
+  },
+  "mars": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "cloud sara technologies": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "politics for impact": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "vy systems": {
+    "checked": "2026-12-22",
+    "hit": "smartrecruiters:vysystems"
+  },
+  "myoperator voicetree technologies": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "strategy": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "okx": {
+    "checked": "2026-12-22",
+    "hit": "greenhouse:okx"
+  },
+  "botfriday ai": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "jane street": {
+    "checked": "2026-12-22",
+    "hit": "greenhouse:janestreet"
+  },
+  "ss and c technologies": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "lagrange point": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "auriga it": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "lyzr ai": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "avalara": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "decentralized masters": {
+    "checked": "2026-12-22",
+    "hit": "smartrecruiters:decentralizedmasters"
+  },
+  "mygotovet": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "slb": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "persistent systems": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "ntt data": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "lseg": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "securityhq": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "renault canteleu": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "chevron": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "billtrust": {
+    "checked": "2026-12-22",
+    "hit": "greenhouse:billtrust"
+  },
+  "simplot": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "cornerstone ondemand": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "rodeo fx": {
+    "checked": "2026-12-22",
+    "hit": "smartrecruiters:rodeofx"
+  },
+  "patanjali research foundation": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "version 1": {
+    "checked": "2026-12-22",
+    "hit": "smartrecruiters:version1"
+  },
+  "medicaps university": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "siemens digital industries software": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "yoti": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "zealant consulting": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "team geek solutions": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "bcd travel": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "atlas copco": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "lucion services": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "teemz": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "tarion": {
+    "checked": "2026-12-22",
+    "hit": "breezy:tarion"
+  },
+  "trafigura": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "pet valu": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "grant thornton australia": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "clayton utz": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "bagel brands": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "collectors": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "cineworld cinemas": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "sewell wallis": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "deekay technical recruitment": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "d7 recruitment": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "canford school": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "axiom": {
+    "checked": "2026-12-22",
+    "hit": "greenhouse:axiom"
+  },
+  "hireful": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "rotork": {
+    "checked": "2026-12-22",
+    "hit": "smartrecruiters:rotork"
+  },
+  "mary s meals": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "unitech engineering": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "nsah t alliance homes": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "absolute interpreting and translations": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "career development": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "hozelock": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "st mungo s": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "thermatic": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "northern gas networks": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "h and j martin": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "rubicon recruitment": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "connect2dudley": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "connect2swindon": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "mag manchester airports": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "trades union congress": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "salt search": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "forward trust": {
+    "checked": "2026-12-22",
+    "hit": "greenhouse:forward"
+  },
+  "insight select": {
+    "checked": "2026-12-22",
+    "hit": "greenhouse:insight"
+  },
+  "river tees multi academy trust": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "nottingham high school": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "worldpay": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "royal caribbean": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "partners": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "ocado retail": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "news": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "csl behring": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "centurion selection": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "severn trent green power": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "belmond": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "sbfm": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "dhl": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "chm": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "cognita": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "adviserplus": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "st michael s hospice": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "td synnex": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "health research authority": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "four corners property management": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "mccann central": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "nationwide": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "bank of america": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "lldc": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "incora": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "fiserv": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "health partners": {
+    "checked": "2026-12-22",
+    "hit": "smartrecruiters:healthpartners"
+  },
+  "four recruitment": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "kat recruitment": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "opportunity hub": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "get staffed": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "works": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "wunderman thompson": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "recruitmentrevolution com": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "mercury hampton": {
+    "checked": "2026-12-22",
+    "hit": "greenhouse:mercury"
+  },
+  "team jobs commercial": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "rise 10 talent": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "arla foods": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "renault retail": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "glen callum associates": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "attega": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "travail employment": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "bachy soletanche": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "joshua robert recruitment": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "graham rose": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "cityscape recruitment": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "nuovo photography": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "bmt": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "surbana jurong": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "mass general brigham": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "appgate": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "evidence action": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "centene": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "usc": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "access": {
+    "checked": "2026-12-22",
+    "hit": "ashby:access"
+  },
+  "pennant": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "lv collective": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "merative": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "papa johns": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "midi health": {
+    "checked": "2026-12-22",
+    "hit": "greenhouse:midihealth"
+  },
+  "trustage": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "us00 remote us90": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "fusion people": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "planet recruitment": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "parkdean resorts": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "kiota recruitment": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "branta consulting": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "wasterecruit": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "mane contract services": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "kairos recruitment": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "thrive personnel": {
+    "checked": "2026-12-22",
+    "hit": "greenhouse:thrive"
+  },
+  "optima": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "marson w e and": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "advancing people": {
+    "checked": "2026-12-22",
+    "hit": null
+  },
+  "connect personnel": {
+    "checked": "2026-12-22",
+    "hit": "smartrecruiters:connectpersonnel"
   }
 }
