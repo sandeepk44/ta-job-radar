@@ -1,16 +1,16 @@
 {
   "uk": {
-    "updated": "2026-12-17T18:47:45",
-    "count": 126864,
+    "updated": "2026-12-25T06:51:18",
+    "count": 126868,
     "ok": true
   },
   "us": {
     "ok": false,
     "error": "no DOL LCA file could be read (set repo variable US_H1B_URLS to the xlsx link, or add data/sponsors/manual/us_*.csv)",
-    "last_attempt": "2026-12-24T06:37:40"
+    "last_attempt": "2026-12-25T06:51:21"
   },
   "nl": {
-    "updated": "2026-12-17T18:47:47",
+    "updated": "2026-12-25T06:51:20",
     "count": 12975,
     "ok": true
   }
